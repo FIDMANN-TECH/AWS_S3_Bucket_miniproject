@@ -1,0 +1,3 @@
+you are welcome to s3 bucket.
+I have enabled versioning in the s3 bucket.
+I just replicated my s3  bucket for high availability 
